@@ -1,0 +1,301 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: poppins;
+	font-weight: 300;
+	color: #948282;
+}
+
+.heading {
+	display: none;
+	justify-content: space-between;
+	align-items: center;
+	height: 66px;
+	padding-left: 60px;
+	background-color: #ffffff;
+	border-bottom: 1px solid #eaeaea;
+
+}
+
+.headingMobile {
+	margin: 0 28px 0 28px;
+	display: flex;
+	align-items: center;
+	gap: 21px;
+	height: 55px;
+
+}
+
+.headingMobile img {
+	height: 28px;
+	width: 28px;
+
+}
+
+.heading img {
+	height: 30px;
+	width: auto;
+}
+
+.nav-menu {
+	display: flex;
+	justify-content: center;
+	flex-grow: 2;
+	gap: 30px;
+	font-size: 14;
+	color: #4D4D4D;
+}
+
+.nav-menu button {
+	background: none;
+	border: none;
+	font-size: 14px;
+	font-weight: 500;
+	cursor: pointer;
+}
+
+.header-actions {
+	display: flex;
+	margin-right: 150px;
+	gap: 15px;
+}
+
+.icon-button {
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 5px;
+	display: flex;
+	align-items: center;
+	height: 20px;
+	width: 20px;
+}
+
+.icon-button img {
+	width: 20px;
+	height: 20px;
+}
+
+.separator {
+	display: flex;
+	margin: 28px 0 18px 0;
+	height: 1px;
+	background-color: #948282;
+	width: 100%;
+}
+
+.productTitle {
+	font-size: 28;
+	line-height: 45px;
+	width: 342px;
+	margin-top: 52px;
+	color: #4D4D4D;
+}
+
+.productFeatures {
+	display: flex;
+	flex-wrap: wrap;
+	grid-template-columns: 1fr 1fr;
+	justify-content: space-between;
+}
+
+.productDescription {
+	height: 108px;
+	width: 396px;
+}
+
+h1 {
+	text-transform: uppercase;
+	font-weight: 400;
+}
+
+h4 {
+	text-transform: uppercase;
+	font-weight: 400;
+}
+
+.quote {
+	width: 373px;
+	line-height: 23px;
+	margin-top: 8px;
+}
+
+.productFeature {
+	padding: 31px 0 0 0;
+	width: fit-content;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+}
+
+.cartAction {
+	display: flex;
+	flex-direction: row;
+	margin-bottom: 14px;
+}
+
+.quantityBtn {
+
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-around;
+	height: 47px;
+	width: 111px;
+	outline-width: 1px;
+	outline-color: black;
+	outline-style: solid;
+
+}
+
+.addtocartBtn {
+	margin-left: 17px;
+	height: 47px;
+	width: 271px;
+	background-color: #BFABAB;
+	border-width: 0;
+	text-transform: uppercase;
+	font-size: 16px;
+}
+
+@media (max-width: 768px) {
+	.nav-menu {
+		display: none;
+	}
+}
+
+.h1 {
+	text-transform: uppercase;
+}
+
+.productpage {
+	display: flex;
+	flex-direction: column;
+	flex-wrap: nowrap;
+	width: 90vw;
+}
+
+.navigationPathinline {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-transform: uppercase;
+	font-size: 10;
+	line-height: 16px;
+
+	width: 100vw;
+	height: 43px;
+}
+
+.prodImg {
+	width: 100vw;
+}
+
+.productDetails {
+	width: 100vw;
+	padding: 28px;
+	background-color: #F6F6F5;
+}
+
+.additionalProdDesc {
+	width: 100vw;
+	padding: 0 26px;
+}
+
+.additionalProdDesc .separator {
+	width: 100%;
+	margin: 24px 0;
+}
+
+.navigationPath {
+	display: none;
+	margin-top: 25px;
+	background-color: #F6F6F5;
+}
+
+.productDescription {
+	width: 100%;
+}
+
+.expandAdditionalSegment {
+	height: 23px;
+	width: 18px;
+	border: none;
+	background-color: transparent;
+}
+
+@media (min-width: 1000px) {
+
+	/* znaci vise od min width pixela se applaja stajling*/
+	.productpage {
+		flex-direction: unset;
+		flex-wrap: wrap;
+	}
+
+	.navigationPathinline {
+		display: none;
+	}
+
+	.navigationPath {
+		display: flex;
+		width: auto;
+		line-height: 22px;
+		font-size: 11;
+		text-transform: uppercase;
+		gap: 9px;
+		background-color: transparent;
+
+	}
+
+	.prodImg {
+		width: 900px;
+		height: 770px;
+	}
+
+	.productDetails {
+		width: 396px;
+		margin: 0 0 0 63px;
+		padding: 0;
+		background-color: transparent;
+	}
+
+	.heading {
+		display: flex;
+	}
+
+	.headingMobile {
+		display: none;
+	}
+
+	.separator {
+		width: 396px;
+	}
+
+	@keyframes wiggle {
+		0% {
+			transform: rotate(0deg);
+		}
+
+		25% {
+			transform: rotate(10deg);
+		}
+
+		50% {
+			transform: rotate(-10deg);
+		}
+
+		75% {
+			transform: rotate(10deg);
+		}
+
+		100% {
+			transform: rotate(0deg);
+		}
+	}
+
+	.animate-wiggle {
+		animation: wiggle 0.4s ease-in-out;
+		display: flex;
+	}
+}
